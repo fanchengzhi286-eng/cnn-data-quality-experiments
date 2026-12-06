@@ -1,0 +1,9 @@
+# Python >= 3.10
+# Install a mutually compatible torch / torchvision pair for your platform
+# (CPU or CUDA) following the official PyTorch instructions, e.g.:
+#   python -m pip install torch torchvision numpy scikit-learn matplotlib
+torch
+torchvision
+numpy
+scikit-learn
+matplotlib
